@@ -58,6 +58,9 @@ heatmap shows enriched gene sets among the negative loading genes for the factor
 Run gsea separately for all cell types of one specified factor and plot results
 }
 \examples{
+\donttest{
+# Note: downloads data locally in a cache
 test_container <- run_gsea_one_factor(test_container, factor_select=1,
 method="fgsea", thresh=0.05, db_use="Hallmark", signed=TRUE)
+}
 }

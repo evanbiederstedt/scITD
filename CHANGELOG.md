@@ -1,5 +1,14 @@
 ## Upcoming
 
+
+## [1.0.5] - 2026-December-01
+
+### Changed
+- Fixes for CRAN, as examples/tests creating intermediate outputs 
+  within `~/.cache/R/msigdbr`, originating from the `msigdbr` package. 
+  Namely, use `/dontest{}` for the function `run_gsea_one_factor()`
+- Evan took over as the maintainer to get the package back on CRAN
+
 ## [1.0.4] - 2023-09-06
 
 ### Changed

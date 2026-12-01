@@ -142,29 +142,3 @@ subset_scMinimal <- function(scMinimal, ctypes_use=NULL,cells_use=NULL,
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

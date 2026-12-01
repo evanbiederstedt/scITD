@@ -78,20 +78,24 @@ importFrom(Rcpp,sourceCpp)
 importFrom(Rmisc,summarySE)
 importFrom(circlize,colorRamp2)
 importFrom(dplyr,"%>%")
-importFrom(grDevices,col2rgb)
-importFrom(grDevices,dev.off)
-importFrom(grDevices,pdf)
-importFrom(grDevices,rgb)
+importFrom(grDevices,
+  col2rgb,
+  dev.off,
+  pdf,
+  rgb
+)
 importFrom(grid,gpar)
 importFrom(parallel,mclapply)
-importFrom(stats,anova)
-importFrom(stats,aov)
-importFrom(stats,as.formula)
-importFrom(stats,cor)
-importFrom(stats,dist)
-importFrom(stats,hclust)
-importFrom(stats,lm)
-importFrom(stats,p.adjust)
-importFrom(stats,quantile)
-importFrom(stats,sd)
+importFrom(stats,
+  anova,
+  aov,
+  as.formula,
+  cor,
+  dist,
+  hclust,
+  lm,
+  p.adjust,
+  quantile,
+  sd
+)
 useDynLib(scITD)

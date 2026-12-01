@@ -260,8 +260,11 @@ run_hypergeometric_gsea <- function(container, factor_select, ctype, up_down,
 #' @export
 #' 
 #' @examples
+#' \donttest{
+#' # Note: downloads data locally in a cache
 #' test_container <- run_gsea_one_factor(test_container, factor_select=1,
 #' method="fgsea", thresh=0.05, db_use="Hallmark", signed=TRUE)
+#' }
 run_gsea_one_factor <- function(container, factor_select, method="fgsea", thresh=0.05,
                                 db_use="GO", signed=TRUE, min_gs_size=15, max_gs_size=500,
                                 reset_other_factor_plots=FALSE, draw_plot=TRUE, 

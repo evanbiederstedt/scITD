@@ -22,13 +22,13 @@ get_de_res <- function(container,de_variable) {
     if (is.factor(d_meta[,de_variable])) {
       if (length(levels(d_meta[,de_variable])==2)) {
         # run DE t-test
-        ct_res <- plapply(1:ncol(pb),function(j) {
+        ct_res <- sccore::plapply(1:ncol(pb),function(j) {
           tmp <- cbind.data.frame(pb[,j],d_meta[rownames(pb),de_variable])
           colnames(tmp) <- c('expr','meta')
           g1 <- tmp$expr[tmp$meta==0]
           g2 <- tmp$expr[tmp$meta==1]
-          tres <- wilcox.test(g1,g2)
-          tres <- t.test(g1,g2)
+          tres <- stats::wilcox.test(g1,g2)
+          tres <- stats::t.test(g1,g2)
           tres_pval <- tres$p.value
           names(tres_pval) <- colnames(pb)[j]
           return(tres_pval)
@@ -37,7 +37,7 @@ get_de_res <- function(container,de_variable) {
       }
     } else if (is.numeric(d_meta[,de_variable])) { # otherwise if variable is numeric do lm
       # run lm test
-      ct_res <- plapply(1:ncol(pb),function(j) {
+      ct_res <- sccore::plapply(1:ncol(pb),function(j) {
         if (all(pb[,j])==pb[1,j]) {
           myres <- NA
           names(myres) <- colnames(pb)[j]

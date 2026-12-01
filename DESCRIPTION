@@ -1,9 +1,8 @@
 Package: scITD
 Title: Single-Cell Interpretable Tensor Decomposition
-Version: 1.0.4
-Date: 2023-09-06
-Authors@R: c(person("Jonathan", "Mitchel", email="jonathan.mitchel3@gmail.com", role=c("cre","aut")), person("Evan", "Biederstedt", email="evan.biederstedt@gmail.com", role="aut"), person("Peter", "Kharchenko", email="peter_kharchenko@hms.harvard.edu", role="aut"))
-Maintainer: Jonathan Mitchel <jonathan.mitchel3@gmail.com>
+Version: 1.0.5
+Authors@R: c(person("Jonathan", "Mitchel", email="jonathan.mitchel3@gmail.com", role="aut"), person("Evan", "Biederstedt", email="evan.biederstedt@gmail.com", role=c("cre","aut")), person("Peter", "Kharchenko", email="peter_kharchenko@hms.harvard.edu", role="aut"))
+Maintainer: Evan Biederstedt <evan.biederstedt@gmail.com>
 Description: Single-cell Interpretable Tensor Decomposition (scITD) employs the 
     Tucker tensor decomposition to extract multicell-type gene expression patterns 
     that vary across donors/individuals. This tool is geared for use with single-cell
@@ -32,6 +31,7 @@ Imports:
     reshape2,
     parallel,
     ComplexHeatmap,
+    grid,
     ggplot2,
     mgcv,
     utils,
@@ -52,7 +52,6 @@ Suggests:
     rmarkdown, 
     testthat,
     coda.base,
-    grid,
     simplifyEnrichment,
     WGCNA,
     cowplot,
@@ -67,6 +66,6 @@ Suggests:
     betareg,
     slam,
     tm
-RoxygenNote: 7.2.3
 LinkingTo: Rcpp, RcppArmadillo, RcppProgress
 NeedsCompilation: yes
+Config/roxygen2/version: 8.1.1
